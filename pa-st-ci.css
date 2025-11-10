@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(115, 182, 115);
+}
+
+.start {
+    font-weight: 900;
+    font-family: Tahoma;
+    color: crimson;
+    text-align: center;
+    font-size: 50px;
+    margin-top: 5rem;
+}
+
+button {
+    height: 44px;
+    width: 120px;
+    background-color: black;
+    font-size: 20px;
+    color: wheat;
+    display: block;
+    margin: 0 auto;
+    margin-top: 43px;
+    border-radius: 11px;
+    border: none;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+.main {
+    height: 240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 10px;
+}
+
+.box {
+    height: 165px;
+    width: 165px;
+    background-color: bisque;
+    border: 0 solid black;
+    border-radius: 50%;
+}
+
+.box:hover {
+    border: 3px solid greenyellow;
+    cursor: pointer;
+}
+
+.stone {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYcTBlXdfXtJ7Z8MVxYYyxv-3RrGhZIewxvw&s");
+    background-size: cover;
+}
+
+.paper {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLjSpMDaXaK7hPYCOrLiw4GcpNCdrDxUqBig&s");
+    background-size: cover;
+}
+
+.Cisear {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzUoBFnNu4LamGEnYgNuq7gHmmWo8IJk4ymA&s");
+    background-size: cover;
+}
+
+.para {
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+}
+
+.your {
+    font-size: 1.7rem;
+    color: rgb(11, 20, 20);
+}
+
+.comp {
+    font-size: 1.7rem;
+    color: rgb(11, 20, 20);
+}
+
+.masg1 {
+    font-size: 2.2rem;
+    font-family: Impact;
+    color: black;
+    text-align: center;
+    margin-top: 50px;
+}
